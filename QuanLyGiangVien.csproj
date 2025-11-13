@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D16D6D0D-FB07-4BF1-A1BA-35A4A17E8E37}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>WindowsFormsApp1</RootNamespace>
+    <AssemblyName>WindowsFormsApp1</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DBConnection.cs" />
+    <Compile Include="FrmDN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDN.Designer.cs">
+      <DependentUpon>FrmDN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmKTLTGD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmKTLTGD.Designer.cs">
+      <DependentUpon>FrmKTLTGD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmPCGD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmPCGD.Designer.cs">
+      <DependentUpon>FrmPCGD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmPhanCongLai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmPhanCongLai.Designer.cs">
+      <DependentUpon>FrmPhanCongLai.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSuaGV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSuaGV.Designer.cs">
+      <DependentUpon>FrmSuaGV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSuaHK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSuaHK.Designer.cs">
+      <DependentUpon>FrmSuaHK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSuaMH.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSuaMH.Designer.cs">
+      <DependentUpon>FrmSuaMH.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSuaPC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSuaPC.Designer.cs">
+      <DependentUpon>FrmSuaPC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmThemPC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmThemPC.Designer.cs">
+      <DependentUpon>FrmThemPC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSuaTK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSuaTK.Designer.cs">
+      <DependentUpon>FrmSuaTK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmTKVBC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmTKVBC.Designer.cs">
+      <DependentUpon>FrmTKVBC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmTCTT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmTCTT.Designer.cs">
+      <DependentUpon>FrmTCTT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmQLMH.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmQLMH.Designer.cs">
+      <DependentUpon>FrmQLMH.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmQLTK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmQLTK.Designer.cs">
+      <DependentUpon>FrmQLTK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmQLHK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmQLHK.Designer.cs">
+      <DependentUpon>FrmQLHK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmThemTK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmThemTK.Designer.cs">
+      <DependentUpon>FrmThemTK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmThemMH.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmThemMH.Designer.cs">
+      <DependentUpon>FrmThemMH.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmThemHK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmThemHK.Designer.cs">
+      <DependentUpon>FrmThemHK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmThemGV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmThemGV.Designer.cs">
+      <DependentUpon>FrmThemGV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmQLGV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmQLGV.Designer.cs">
+      <DependentUpon>FrmQLGV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FrmDN.resx">
+      <DependentUpon>FrmDN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmKTLTGD.resx">
+      <DependentUpon>FrmKTLTGD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPCGD.resx">
+      <DependentUpon>FrmPCGD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPhanCongLai.resx">
+      <DependentUpon>FrmPhanCongLai.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSuaGV.resx">
+      <DependentUpon>FrmSuaGV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSuaHK.resx">
+      <DependentUpon>FrmSuaHK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSuaMH.resx">
+      <DependentUpon>FrmSuaMH.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSuaPC.resx">
+      <DependentUpon>FrmSuaPC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmThemPC.resx">
+      <DependentUpon>FrmThemPC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSuaTK.resx">
+      <DependentUpon>FrmSuaTK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmTKVBC.resx">
+      <DependentUpon>FrmTKVBC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmTCTT.resx">
+      <DependentUpon>FrmTCTT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmQLMH.resx">
+      <DependentUpon>FrmQLMH.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmQLTK.resx">
+      <DependentUpon>FrmQLTK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmQLHK.resx">
+      <DependentUpon>FrmQLHK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmThemTK.resx">
+      <DependentUpon>FrmThemTK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmThemMH.resx">
+      <DependentUpon>FrmThemMH.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmThemHK.resx">
+      <DependentUpon>FrmThemHK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmThemGV.resx">
+      <DependentUpon>FrmThemGV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmQLGV.resx">
+      <DependentUpon>FrmQLGV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
